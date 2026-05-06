@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Peer Consulting Resources - IT Consulting</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&amp;family=Raleway:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#081a3a",
+                "accent-blue": "#1789c1",
+                "nav-default": "#0F0F0F",
+                "background-light": "#f6f7f8",
+                "background-dark": "#111721",
+                "border-light": "#E6E8EB",
+              },
+              fontFamily: {
+                "display": ["Raleway", "Public Sans", "sans-serif"],
+                "body": ["Noto Sans", "sans-serif"],
+              },
+              transitionDuration: {
+                '120': '120ms',
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+              animation: {
+                'scroll': 'scroll 25s linear infinite',
+              },
+              keyframes: {
+                scroll: {
+                  '0%': { transform: 'translateX(0)' },
+                  '100%': { transform: 'translateX(-50%)' },
+                }
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        h1, h2, h3, h4, h5, h6 { font-family: 'Raleway', sans-serif; }
+        body, p, a, li, span { font-family: 'Noto Sans', sans-serif; }
+        .nav-link {
+            color: #0F0F0F;
+            position: relative;
+            text-decoration: none;
+            transition: color 120ms ease-in-out;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #1789c1;
+            transition: width 120ms ease-in-out;
+        }
+        .nav-link:hover {
+            color: #1789c1;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .dark .nav-link {
+            color: #e2e8f0;
+        }
+        .dark .nav-link:hover {
+            color: #1789c1;
+        }
+        .btn-primary {
+            background-color: #081a3a;
+            color: white;
+            transition: background-color 120ms ease-in-out, transform 120ms ease-in-out;
+        }
+        .btn-primary:hover {
+            background-color: #051024;
+            transform: translateY(-1px);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            border: 1px solid #081a3a;
+            color: #081a3a;
+            transition: background-color 120ms ease-in-out, color 120ms ease-in-out;
+        }
+        .btn-secondary:hover {
+            background-color: #081a3a;
+            color: white;
+        }
+        .btn-secondary-hero {
+            background-color: transparent;
+            border: 1px solid white;
+            color: white;
+            transition: background-color 120ms ease-in-out, color 120ms ease-in-out;
+        }
+        .btn-secondary-hero:hover {
+            background-color: white;
+            color: #081a3a;
+        }
+        .card-hover {
+            border: 1px solid #E6E8EB;
+            transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            border-color: #1789c1;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+        .dark .card-hover {
+            border-color: rgba(255,255,255,0.1);
+        }
+        .dark .card-hover:hover {
+            border-color: #1789c1;
+        }
+        .icon-hover {
+            transition: opacity 120ms ease-in-out, color 120ms ease-in-out;
+        }
+        .icon-hover:hover {
+            opacity: 0.8;
+        }
+        .pause-hover:hover {
+            animation-play-state: paused;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @keyframes subtle-zoom {
+            0% { transform: scale(1.0); }
+            100% { transform: scale(1.15); }
+        }
+        .hero-zoom {
+            animation: subtle-zoom 25s infinite alternate ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 antialiased flex flex-col min-h-screen">
+<div class="bg-primary text-white py-2 text-sm border-b border-white/10">
+<div class="container mx-auto px-6 lg:px-12 flex flex-col sm:flex-row justify-between items-center gap-2">
+<div class="flex items-center space-x-6">
+<span class="flex items-center gap-2"><span class="material-icons text-sm">phone</span> +1 732 444 4645</span>
+<span class="flex items-center gap-2"><span class="material-icons text-sm">email</span> contact@peer-consulting.com</span>
+</div>
+<div class="flex items-center space-x-4">
+<a class="hover:text-gray-300 icon-hover transition-colors" href="https://www.linkedin.com/company/peer-consulting/posts/?feedView=all"><span class="sr-only">LinkedIn</span>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="hover:text-gray-300 icon-hover transition-colors" href="#"><span class="sr-only">X (Twitter)</span>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+</a>
+</div>
+</div>
+</div>
+<header class="bg-white dark:bg-background-dark border-b border-border-light dark:border-white/10 sticky top-0 z-50 shadow-sm">
+<div class="container mx-auto px-6 lg:px-12 h-20 flex justify-between items-center">
+<a class="flex items-center gap-3 group" href="Home.html">
+  <svg viewBox="0 0 100 100" class="w-16 h-16 flex-shrink-0 transition-transform group-hover:scale-105 drop-shadow-sm">
+    <defs>
+      <g id="hs-color">
+        <circle cx="0" cy="-36" r="10"/>
+        <path d="M -26,-20 C -12,-10 -2,6 0,20 C 2,6 12,-10 26,-20 C 14,-14 4,-6 0,-9 C -4,-6 -14,-14 -26,-20 Z"/>
+      </g>
+    </defs>
+    <g transform="translate(50, 50)">
+      <use href="#hs-color" fill="#7cb342" transform="rotate(-54)" />
+      <use href="#hs-color" fill="#fbc02d" transform="rotate(18)" />
+      <use href="#hs-color" fill="#e64a19" transform="rotate(90)" />
+      <use href="#hs-color" fill="#0a1930" transform="rotate(162)" />
+      <use href="#hs-color" fill="#0288d1" transform="rotate(234)" />
+    </g>
+  </svg>
+  <div class="flex flex-col justify-center gap-[2px]">
+    <div class="flex items-baseline leading-none">
+      <span class="text-[#202020] font-black font-display text-[26px] tracking-tight">PEER</span>
+    </div>
+    <div class="flex items-baseline leading-none mt-[-2px]">
+      <span class="text-[#202020] font-black font-display text-[24px] tracking-tight">CONSULTING</span>
+    </div>
+    <span class="text-gray-500 font-body text-[11px] font-bold tracking-[0.22em] leading-none mt-[2px]">RESOURCES</span>
+  </div>
+</a>
+<nav class="hidden md:flex space-x-8 h-full items-center">
+<a class="nav-link h-full flex items-center font-medium px-1" href="Home.html">Home</a>
+<a class="nav-link h-full flex items-center font-medium px-1" href="AboutUs.html">About</a>
+<a class="nav-link h-full flex items-center font-medium px-1" href="OurServices.html">Services</a>
+<a class="nav-link h-full flex items-center font-medium px-1" href="Blogs.html">Blogs</a>
+<a class="nav-link h-full flex items-center font-medium px-1" href="Careers.html">Career</a>
+</nav>
+<button aria-label="menu" class="md:hidden text-primary dark:text-white p-2" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+<span class="material-icons">menu</span>
+</button>
+</div>
+<div class="hidden md:hidden bg-white dark:bg-background-dark border-t border-border-light dark:border-white/10 px-6 py-4 flex flex-col" id="mobile-menu">
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="Home.html">Home</a>
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="AboutUs.html">About</a>
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="OurServices.html">Services</a>
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="Blogs.html">Blogs</a>
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="Careers.html">Career</a>
+</div>
+</header>
+<section class="bg-primary dark:bg-background-dark py-20 lg:py-32 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-blue-400 via-primary to-transparent"></div>
+<div class="container mx-auto px-6 lg:px-12 relative z-10 grid grid-cols-12 gap-8 items-center">
+<div class="col-span-12 lg:col-span-8">
+<h1 class="text-white text-4xl lg:text-[56px] font-display font-bold leading-tight mb-6 tracking-tight">
+                    Driving Digital Transformation Through Trusted Technology Solutions
+                </h1>
+<p class="text-slate-300 text-lg lg:text-[20px] font-body mb-10 max-w-2xl leading-relaxed">
+                    We empower organizations to navigate complexity and achieve sustainable growth through innovative IT strategies and expert consulting.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="inline-flex justify-center items-center px-8 py-4 bg-white text-primary font-bold rounded hover:bg-slate-100 transition-colors shadow-lg transform hover:-translate-y-px" href="OurServices.html">
+                        Explore Our Services
+                    </a>
+<a class="inline-flex justify-center items-center px-8 py-4 border border-white text-white font-bold rounded hover:bg-white hover:text-primary transition-colors btn-secondary-hero" href="AboutUs.html">
+                        Learn About Us
+                    </a>
+</div>
+</div>
+<div class="hidden lg:block lg:col-span-4 relative h-full min-h-[300px]">
+<img alt="Abstract data visualization network nodes" class="hero-zoom rounded-xl opacity-40 mix-blend-overlay absolute inset-0 w-full h-full object-cover" data-alt="Abstract data visualization network nodes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBg8YlflsMnxgK-xgtbqEj42WfhTF16Q5IZ4emcRiGmFIFVjU47Cj98y7k1NI9eUg3wVqMizUi1DFTjeazFJZWsSzS6ROdLWOjk7bpGOa87MoqcuM6hEaN68mk0bR6kvmtVQ3TC_48zrl_i053-7l36hZwT9XrffEN92ph5UBAFfogJAjz6MMJDUMTFaE0wx-GgANSZVLB8x9q6wE_F-VaVpvWuh5y0CQIZamiPKG48uk-l_1X0jnZ4bgu50kblVA_y18chXB4wY5yd"/>
+</div>
+</div>
+</section>
+<section class="py-16 bg-white dark:bg-background-dark border-y border-border-light dark:border-white/10">
+<div class="container mx-auto px-6 lg:px-12 mb-8 text-center">
+<h2 class="text-3xl lg:text-4xl font-display font-bold text-primary dark:text-white mb-4">Certifications</h2>
+</div>
+<div class="relative w-full overflow-hidden pb-4">
+<div class="flex w-[200%] animate-scroll pause-hover">
+<div class="flex w-1/2 justify-around items-center px-4 gap-6">
+  <!-- Card 1 -->
+  <div class="bg-white px-4 py-4 shadow-md rounded border border-gray-100 flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-[10px] font-bold text-blue-600 uppercase tracking-tighter leading-none mb-1 text-center">New York State Of Opportunity</span>
+     <span class="text-xs font-black text-gray-800 tracking-wide text-center">MWBE CERTIFIED</span>
+  </div>
+  <!-- Card 2 -->
+  <div class="bg-white px-4 py-4 shadow-md rounded border border-gray-100 flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-[10px] font-bold text-blue-500 uppercase tracking-tighter leading-none mb-1">New York City</span>
+     <span class="text-3xl font-black text-blue-900 tracking-tighter leading-none">M/WBE</span>
+     <span class="text-[8px] text-gray-500 uppercase mt-1 text-center">Minority and Women-Owned Business</span>
+  </div>
+  <!-- Card 3 -->
+  <div class="bg-white px-4 py-4 shadow-md rounded border border-gray-100 flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <div class="w-12 h-12 rounded-full border-2 border-yellow-500 flex items-center justify-center bg-blue-50">
+       <span class="text-[8px] text-center font-bold text-blue-900 leading-none">THE STATE OF<br>NEW JERSEY</span>
+     </div>
+  </div>
+  <!-- Card 4 -->
+  <div class="bg-blue-800 px-4 py-4 shadow-md rounded flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 border border-yellow-400 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-sm font-black text-white leading-tight text-center">PORT AUTHORITY<br>NY NJ</span>
+     <span class="text-[9px] text-yellow-400 mt-2 tracking-widest uppercase text-center">AIR LAND RAIL SEA</span>
+  </div>
+  <!-- Card 5 -->
+  <div class="bg-white px-4 py-4 shadow-md rounded border border-gray-100 flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-xl font-black text-gray-800 tracking-tight">HUB<span class="text-yellow-500">Zone</span></span>
+     <span class="text-[10px] tracking-[0.2em] text-gray-500 mt-1 uppercase text-center border-t border-black w-full pt-1">Certified</span>
+  </div>
+  <!-- Card 6 -->
+  <div class="bg-black px-4 py-4 shadow-md rounded flex items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-2xl font-serif text-white tracking-tighter">Connectic<span class="text-red-500 text-3xl leading-none">~</span>t</span>
+  </div>
+</div>
+<!-- DUPLICATE SET FOR INFINITE SCROLL -->
+<div class="flex w-1/2 justify-around items-center px-4 gap-6">
+  <!-- Card 1 -->
+  <div class="bg-white px-4 py-4 shadow-md rounded border border-gray-100 flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-[10px] font-bold text-blue-600 uppercase tracking-tighter leading-none mb-1 text-center">New York State Of Opportunity</span>
+     <span class="text-xs font-black text-gray-800 tracking-wide text-center">MWBE CERTIFIED</span>
+  </div>
+  <!-- Card 2 -->
+  <div class="bg-white px-4 py-4 shadow-md rounded border border-gray-100 flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-[10px] font-bold text-blue-500 uppercase tracking-tighter leading-none mb-1">New York City</span>
+     <span class="text-3xl font-black text-blue-900 tracking-tighter leading-none">M/WBE</span>
+     <span class="text-[8px] text-gray-500 uppercase mt-1 text-center">Minority and Women-Owned Business</span>
+  </div>
+  <!-- Card 3 -->
+  <div class="bg-white px-4 py-4 shadow-md rounded border border-gray-100 flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <div class="w-12 h-12 rounded-full border-2 border-yellow-500 flex items-center justify-center bg-blue-50">
+       <span class="text-[8px] text-center font-bold text-blue-900 leading-none">THE STATE OF<br>NEW JERSEY</span>
+     </div>
+  </div>
+  <!-- Card 4 -->
+  <div class="bg-blue-800 px-4 py-4 shadow-md rounded flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 border border-yellow-400 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-sm font-black text-white leading-tight text-center">PORT AUTHORITY<br>NY NJ</span>
+     <span class="text-[9px] text-yellow-400 mt-2 tracking-widest uppercase text-center">AIR LAND RAIL SEA</span>
+  </div>
+  <!-- Card 5 -->
+  <div class="bg-white px-4 py-4 shadow-md rounded border border-gray-100 flex flex-col items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-xl font-black text-gray-800 tracking-tight">HUB<span class="text-yellow-500">Zone</span></span>
+     <span class="text-[10px] tracking-[0.2em] text-gray-500 mt-1 uppercase text-center border-t border-black w-full pt-1">Certified</span>
+  </div>
+  <!-- Card 6 -->
+  <div class="bg-black px-4 py-4 shadow-md rounded flex items-center justify-center w-48 h-24 flex-shrink-0 cursor-pointer hover:shadow-lg transition-shadow">
+     <span class="text-2xl font-serif text-white tracking-tighter">Connectic<span class="text-red-500 text-3xl leading-none">~</span>t</span>
+  </div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-[#0d1219]">
+<div class="container mx-auto px-6 lg:px-12">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="text-3xl lg:text-4xl font-display font-bold text-primary dark:text-white mb-4">Our Core Capabilities</h2>
+<p class="text-slate-600 dark:text-slate-400">Comprehensive IT solutions designed to meet the evolving demands of the digital landscape.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white dark:bg-background-dark p-10 rounded card-hover group cursor-pointer flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-6xl bg-gradient-to-br from-cyan-400 to-purple-500 text-transparent bg-clip-text mb-6 inline-block">display_settings</span>
+<h3 class="text-xl font-bold font-display text-primary dark:text-white mb-4">Software Application Services</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                        We develop custom applications that fulfill your business requirements using existing and emerging technologies.
+                    </p>
+</div>
+<div class="bg-white dark:bg-background-dark p-10 rounded card-hover group cursor-pointer flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-6xl bg-gradient-to-br from-cyan-400 to-purple-500 text-transparent bg-clip-text mb-6 inline-block">groups</span>
+<h3 class="text-xl font-bold font-display text-primary dark:text-white mb-4">Business Consulting / Advisory</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                        We provide full suite of IT Consulting Services to transform your business. Leverage our deep industry knowledge and technical expertise.
+                    </p>
+</div>
+<div class="bg-white dark:bg-background-dark p-10 rounded card-hover group cursor-pointer flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-6xl bg-gradient-to-br from-cyan-400 to-purple-500 text-transparent bg-clip-text mb-6 inline-block">language</span>
+<h3 class="text-xl font-bold font-display text-primary dark:text-white mb-4">Digital Transformation</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                        We can help drive your transformation and innovation agenda by and building programs that help you operate stronger today and prepare for tomorrow.
+                    </p>
+</div>
+<div class="bg-white dark:bg-background-dark p-10 rounded card-hover group cursor-pointer flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-6xl bg-gradient-to-br from-cyan-400 to-purple-500 text-transparent bg-clip-text mb-6 inline-block">settings</span>
+<h3 class="text-xl font-bold font-display text-primary dark:text-white mb-4">Systems Integration</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                        We can help you manage and/or deliver your critical IT programs and projects. We provide analysis, technical and governance expertise.
+                    </p>
+</div>
+<div class="bg-white dark:bg-background-dark p-10 rounded card-hover group cursor-pointer flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-6xl bg-gradient-to-br from-cyan-400 to-purple-500 text-transparent bg-clip-text mb-6 inline-block">gpp_good</span>
+<h3 class="text-xl font-bold font-display text-primary dark:text-white mb-4">Quality Assurance</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                        We can provide the assurance that your organization deserves through engineering-led QA, solutions assessment, and validation.
+                    </p>
+</div>
+<div class="bg-white dark:bg-background-dark p-10 rounded card-hover group cursor-pointer flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-6xl bg-gradient-to-br from-cyan-400 to-purple-500 text-transparent bg-clip-text mb-6 inline-block">how_to_reg</span>
+<h3 class="text-xl font-bold font-display text-primary dark:text-white mb-4">Staffing</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                        We can help you hire exceptional talent (individuals or team) when you need it. We assume end-to-end ownership and accountability.
+                    </p>
+</div>
+</div>
+<div class="text-center mt-12">
+<a class="btn-primary inline-flex items-center justify-center px-6 py-3 font-semibold rounded" href="OurServices.html">
+                    View All Services
+                </a>
+</div>
+</div>
+</section>
+<section class="py-20 bg-primary text-white dark:bg-background-dark">
+<div class="container mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-12 gap-12 items-center">
+<div class="col-span-12 lg:col-span-6">
+<div class="w-16 h-1 bg-accent-blue mb-6"></div>
+<h2 class="text-3xl lg:text-4xl font-display font-bold text-white mb-6">
+                        Your Strategic Partner in Innovation
+                    </h2>
+<p class="text-slate-300 font-body text-lg leading-relaxed mb-6">
+                        At Peer Consulting Resources, we don't just solve IT problems; we build the foundations for your future success. With over 15 years of industry experience, we bridge the gap between complex technology and business objectives.
+                    </p>
+<p class="text-slate-300 font-body text-lg leading-relaxed mb-8">
+                        Our team of dedicated experts works alongside your staff to deliver tailored solutions that drive efficiency, enhance security, and promote scalability.
+                    </p>
+<a class="text-white font-bold inline-flex items-center gap-2 hover:underline decoration-2 underline-offset-4 decoration-accent-blue transition-all" href="AboutUs.html">
+                        Read Our Full Story <span class="material-icons text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="col-span-12 lg:col-span-6 relative h-[400px]">
+<img alt="Diverse team collaborating in modern office" class="absolute inset-0 w-full h-full object-cover rounded-lg shadow-sm" data-alt="Diverse team collaborating in modern office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5YHLyIM-OaEcUBU0gUvcWvtVpHWN4N0cH5keQhQ1lvhuU49ClI6xXrk5MsOKERCAMR6x_K8BF--FNO8odhZDk-CWg2QUZE05UhrFbkA5hdWtAWL882AoyexK-dypgdeftqXth7jqZcZEaACINvir6IAh8vodNsPsHVAyQ2InIM7oq93ML6oQJYYNMvs3yNVa_rU1R6RtdvcBnzO0k5DD8D_k4QF5ljRCWh85FF_omEa0lZHFkR2ZkmAu111H26Qlg4rBIr6p4lv85"/>
+<div class="absolute -bottom-6 -left-6 w-24 h-24 bg-white/10 rounded-full -z-10 hidden lg:block"></div>
+<div class="absolute -top-6 -right-6 w-32 h-32 bg-[#051126] rounded-full -z-10 hidden lg:block"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-slate-800">
+<div class="container mx-auto px-6 lg:px-12 text-center">
+<div class="mb-12">
+<h2 class="text-3xl lg:text-4xl font-display font-bold text-primary dark:text-white mb-4">Industries We Serve</h2>
+<p class="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Delivering specialized expertise across key sectors to drive value and compliance.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 text-left max-w-5xl mx-auto">
+<div class="relative overflow-hidden rounded-xl bg-primary text-white p-8 lg:p-10 shadow-sm border border-transparent hover:border-accent-blue transition-colors duration-300 cursor-default">
+<div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-bl-full -mr-8 -mt-8"></div>
+<h3 class="text-2xl font-bold font-display text-white mb-4 relative z-10">Public Sector</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-6 relative z-10">Helping federal, state, and local government agencies address critical technology challenges, achieve greater efficiencies, and better serve their citizens through industry best practices.</p>
+<ul class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-2 relative z-10 text-sm">
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Advisory/Business Consulting
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Legacy Modernization
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Infrastructure &amp; Cloud Services
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Digital Transformation
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Enterprise Product Dev
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Quality Eng. &amp; Assurance
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Software App Services
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    IT Staffing
+</li>
+</ul>
+</div>
+<div class="relative overflow-hidden rounded-xl bg-primary text-white p-8 lg:p-10 shadow-sm border border-transparent hover:border-accent-blue transition-colors duration-300 cursor-default">
+<div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-bl-full -mr-8 -mt-8"></div>
+<h3 class="text-2xl font-bold font-display text-white mb-4 relative z-10">Private Sector</h3>
+<p class="text-slate-300 text-sm leading-relaxed mb-6 relative z-10">Delivering mission-critical solutions and fostering technology modernization across Financial, Healthcare, Pharmaceutical, Retail, Telecom, Utilities, and other key industries.</p>
+<ul class="grid grid-cols-1 sm:grid-cols-2 gap-y-3 gap-x-2 relative z-10 text-sm">
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    COTS &amp; MOTS Solutions
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Digital Transformation
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Infrastructure &amp; Cloud Services
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Systems Integration
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Software App Services
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Quality Eng. &amp; Assurance
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    Enterprise Product Dev
+</li>
+<li class="flex items-start text-slate-300">
+<span class="material-icons text-accent-blue text-[16px] mr-2 mt-[3px]">check_circle</span>
+    IT Staffing
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-[#0d1117] relative border-t border-white/10">
+<div class="container mx-auto px-6 lg:px-12 text-center">
+  <h2 class="text-3xl lg:text-5xl font-display font-bold text-white mb-16 tracking-tight">Clients and Technology Partners</h2>
+  
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-16 relative">
+    
+    <!-- Clients side -->
+    <div>
+       <div class="flex items-center justify-center mb-10">
+          <div class="h-px bg-white/20 flex-grow"></div>
+          <h3 class="text-3xl font-bold text-[#84cc16] px-6 font-display">Clients</h3>
+          <div class="h-px bg-white/20 flex-grow"></div>
+       </div>
+
+       <div class="flex flex-wrap justify-center gap-6 items-center text-white/70">
+          <span class="text-xl font-bold font-serif italic">petco</span>
+          <span class="text-xl font-black bg-white rounded-full text-black px-2 py-1 leading-none tracking-tighter">gsk</span>
+          <div class="text-[10px] font-bold text-center leading-tight">NYC<br><span class="text-[8px] font-normal">Consumer and<br>Worker Protection</span></div>
+          <div class="text-[10px] font-bold text-center leading-tight">NYC<br><span class="text-[8px] font-normal">Small Business<br>Services</span></div>
+          <div class="text-[10px] font-bold text-center leading-tight">NYC<br><span class="text-[8px] font-normal">Department of<br>Education</span></div>
+          <span class="text-[10px] font-bold uppercase tracking-widest border border-white/50 px-2 py-1 rounded-full">FDNY</span>
+          <div class="text-[10px] font-bold text-center leading-tight">DENVER<br><span class="text-[7px] font-normal uppercase">The Mile High City</span></div>
+          <span class="text-sm font-bold tracking-tight lowercase text-white">desibasket</span>
+          <div class="text-[10px] font-bold text-center leading-tight">NYC<br><span class="text-[7px] font-normal">Housing Preservation &amp; Development</span></div>
+          <span class="text-xs font-bold tracking-widest">Liquidnet<span class="text-blue-500 text-[10px]">~</span></span>
+          <span class="text-sm font-serif">galax<span class="font-bold">Solutions</span></span>
+          <span class="text-lg font-black tracking-tighter">Genmab</span>
+          <div class="text-[8px] font-bold text-center leading-tight uppercase border border-white/30 p-1">New York City<br>Housing<br>Authority</div>
+          <span class="text-sm font-semibold flex items-center gap-1"><span class="grid grid-cols-2 gap-[1px] w-2 h-2"><span class="bg-[#f25022]"></span><span class="bg-[#7fba00]"></span><span class="bg-[#00a4ef]"></span><span class="bg-[#ffb900]"></span></span> Microsoft</span>
+          <span class="text-lg font-serif font-bold tracking-tight">Prudential</span>
+          <span class="text-sm font-black tracking-tight border-t-[3px] border-white pt-1">NEW YORK CITY DOT</span>
+          <span class="text-[10px] font-bold border rounded-full px-2 py-1">OATH NYC</span>
+          <div class="text-[8px] font-bold leading-tight">Department of<br>Youth &amp; Community<br>Development</div>
+          <span class="text-xs font-black uppercase">City of Anaheim</span>
+          <span class="text-xs font-black tracking-tighter">NYC<span class="text-[8px]">DOITT</span></span>
+       </div>
+    </div>
+
+    <!-- Partners side -->
+    <div>
+       <div class="flex items-center justify-center mb-10">
+          <div class="h-px bg-white/20 flex-grow"></div>
+          <h3 class="text-3xl font-bold text-[#84cc16] px-6 font-display">Partners</h3>
+          <div class="h-px bg-white/20 flex-grow"></div>
+       </div>
+
+       <div class="flex flex-wrap justify-center gap-8 items-center text-white/80">
+          <span class="text-xl font-semibold flex items-center gap-2 mb-2"><span class="grid grid-cols-2 gap-[1px] w-4 h-4"><span class="bg-white"></span><span class="bg-white"></span><span class="bg-white"></span><span class="bg-white"></span></span> Microsoft</span>
+          <span class="text-2xl font-bold tracking-tighter lowercase mb-2">gcom</span>
+          <div class="text-xl font-black tracking-tight leading-none mb-2">orbit<br><span class="text-[8px] font-normal uppercase tracking-widest text-white/50">reporting + analytics</span></div>
+          <span class="text-2xl font-black italic tracking-tighter mb-2">SAIC.</span>
+          <span class="text-xl font-light mb-2">PruTech</span>
+          <span class="text-2xl font-serif font-semibold italic mb-2">Spruce</span>
+          <span class="text-xl font-bold tracking-widest uppercase mb-2 text-gray-300">Archibus</span>
+          <span class="text-xl font-sans font-bold tracking-tight mb-2">Accela</span>
+          <div class="mb-2 text-center"><span class="text-xl font-black uppercase tracking-widest">Mythics</span><br><span class="text-[8px] text-white/50">where your digital modernization takes flight</span></div>
+          <div class="mb-2 text-center"><span class="text-xl font-black uppercase tracking-tighter">TEKsystems<span class="text-blue-500 font-sans text-xs">®</span></span><br><span class="text-[8px] italic uppercase text-right block">Own change</span></div>
+          <span class="text-xl font-black uppercase tracking-tight mb-2">SIMPLIGOV</span>
+          <span class="text-2xl font-bold lowercase tracking-tighter mb-2">infor</span>
+          <div class="mb-2 text-center"><span class="text-xl font-bold tracking-widest uppercase text-white/90">RANGAM</span><br><span class="text-[8px] italic text-white/60">Empathy Drives Innovation®</span></div>
+          <div class="text-center mb-2"><span class="material-icons text-white/70">hub</span><br><span class="text-sm font-bold uppercase tracking-widest">Synergy<br>Technologies</span></div>
+          <div class="text-center mb-2"><span class="text-sm font-serif font-bold">Synergy America, Inc.</span><br><span class="text-[8px] italic text-white/50">Technology Staffing &amp; Solutions</span></div>
+       </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="py-20 bg-white dark:bg-background-dark">
+<div class="container mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div class="max-w-2xl">
+<h2 class="text-3xl lg:text-4xl font-display font-bold text-primary dark:text-white mb-4">Join Our Team</h2>
+<p class="text-slate-600 dark:text-slate-400 text-lg">
+                        We are constantly looking for talented individuals to help us drive innovation. Explore our latest opportunities.
+                    </p>
+</div>
+<a class="hidden md:inline-flex items-center text-primary dark:text-white font-bold hover:underline decoration-2 underline-offset-4 decoration-accent-blue transition-all" href="Careers.html">
+                    View All Openings <span class="material-icons text-sm ml-2">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="border border-border-light dark:border-white/10 rounded p-8 hover:border-accent-blue transition-colors duration-300">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-primary dark:text-white font-display">Senior Solutions Architect</h3>
+<span class="px-3 py-1 bg-green-100 text-green-700 text-xs font-bold rounded-full uppercase">Remote</span>
+</div>
+<p class="text-slate-600 dark:text-slate-300 mb-6 line-clamp-2">
+                        Lead the design and implementation of complex enterprise solutions. You will work closely with stakeholders to define technical requirements and ensure scalable architecture.
+                    </p>
+<a class="btn-primary inline-flex items-center justify-center px-6 py-2 text-sm font-semibold rounded" href="Careers.html">
+                        Apply Now
+                    </a>
+</div>
+<div class="border border-border-light dark:border-white/10 rounded p-8 hover:border-accent-blue transition-colors duration-300">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-primary dark:text-white font-display">Data Engineer</h3>
+<span class="px-3 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-full uppercase">New York, NY</span>
+</div>
+<p class="text-slate-600 dark:text-slate-300 mb-6 line-clamp-2">
+                        Build and maintain robust data pipelines. We are looking for an expert in Python and SQL who can transform raw data into actionable business insights.
+                    </p>
+<a class="btn-primary inline-flex items-center justify-center px-6 py-2 text-sm font-semibold rounded" href="Careers.html">
+                        Apply Now
+                    </a>
+</div>
+</div>
+<div class="mt-8 md:hidden text-center">
+<a class="inline-flex items-center text-primary dark:text-white font-bold hover:underline decoration-2 underline-offset-4 decoration-accent-blue transition-all" href="Careers.html">
+                    View All Openings <span class="material-icons text-sm ml-2">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<footer class="bg-[#1e1936] text-white mt-auto pt-20 pb-10 relative border-t-8 border-[#3b345c]">
+<div class="container mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="flex flex-col items-center md:items-start text-center md:text-left">
+<a href="Home.html" class="flex flex-col items-center md:items-start justify-center cursor-pointer group mb-6">
+  <svg viewBox="0 0 100 100" class="w-20 h-20 flex-shrink-0 transition-transform group-hover:scale-105 mb-3 mx-auto md:mx-0">
+    <defs>
+      <g id="hs-white">
+        <circle cx="0" cy="-36" r="10"/>
+        <path d="M -26,-20 C -12,-10 -2,6 0,20 C 2,6 12,-10 26,-20 C 14,-14 4,-6 0,-9 C -4,-6 -14,-14 -26,-20 Z"/>
+      </g>
+    </defs>
+    <g transform="translate(50, 50)">
+      <use href="#hs-white" fill="#ffffff" transform="rotate(-54)" />
+      <use href="#hs-white" fill="#ffffff" transform="rotate(18)" />
+      <use href="#hs-white" fill="#ffffff" transform="rotate(90)" />
+      <use href="#hs-white" fill="#ffffff" transform="rotate(162)" />
+      <use href="#hs-white" fill="#ffffff" transform="rotate(234)" />
+    </g>
+  </svg>
+  <div class="flex flex-col justify-center text-center md:text-left w-full gap-0.5">
+    <div class="flex flex-wrap items-center justify-center md:justify-start gap-1">
+      <span class="text-white font-black font-display text-xl leading-none tracking-tight">PEER</span>
+      <span class="text-white font-black font-display text-xl leading-none tracking-tight">CONSULTING</span>
+    </div>
+    <span class="text-white/80 font-body text-[10px] font-bold tracking-[0.3em] uppercase leading-none mt-1 mx-auto md:mx-0">RESOURCES</span>
+  </div>
+</a>
+</div>
+<div class="text-center md:text-left">
+<h4 class="font-bold text-[15px] mb-4 text-white tracking-wide">Peer Consulting Resources, Inc</h4>
+<ul class="space-y-3 inline-block md:block font-body">
+<li class="flex items-center gap-3 text-left">
+<span class="material-icons text-white/50 text-[18px]">location_on</span>
+<span class="text-white/70 text-sm">20 Jefferson Plaza, Princeton, NJ 08540</span>
+</li>
+<li class="flex items-center gap-3 text-left">
+<span class="material-icons text-white/50 text-[18px]">schedule</span>
+<span class="text-white/70 text-sm">Monday-Friday 9:00 AM - 5:30 PM</span>
+</li>
+<li class="flex items-center gap-3 text-left">
+<span class="material-icons text-white/50 text-[18px]">phone</span>
+<span class="text-white/70 text-sm">+1 732 444 4645</span>
+</li>
+<li class="flex items-center gap-3 text-left">
+<span class="material-icons text-white/50 text-[18px]">mail</span>
+<span class="text-white/70 text-sm hover:text-white transition-colors cursor-pointer">contact@peer-consulting.com</span>
+</li>
+</ul>
+<div class="flex justify-center md:justify-start gap-4 mt-6">
+<a class="text-white/50 hover:text-white transition-colors" href="#">
+<span class="sr-only">X (Twitter)</span>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+</a>
+<a class="text-white/50 hover:text-white transition-colors" href="https://www.linkedin.com/company/peer-consulting/posts/?feedView=all">
+<span class="sr-only">LinkedIn</span>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+</div>
+</div>
+<div class="text-center md:text-left">
+<ul class="space-y-4">
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="Home.html">Home</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="OurServices.html">Services</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Industries</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Company</a></li>
+</ul>
+</div>
+<div class="text-center md:text-left">
+<ul class="space-y-4">
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="Careers.html">Careers</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Contact</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Terms of Use</a></li>
+</ul>
+</div>
+</div>
+<div class="flex justify-center items-center">
+<p class="text-white/50 text-[11px] font-body tracking-wider">© 2024 Peer Consulting Resources, Inc. All Rights Reserved.</p>
+</div>
+<div class="absolute bottom-8 right-6 lg:right-12">
+<a href="#" class="w-10 h-10 bg-white rounded flex items-center justify-center group hover:bg-gray-200 transition-colors shadow-lg">
+<span class="material-icons text-black group-hover:-translate-y-1 transition-transform">expand_less</span>
+</a>
+</div>
+</div>
+</footer>
+<script src="nav.js"></script>
+</body></html>

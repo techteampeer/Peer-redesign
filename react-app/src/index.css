@@ -1,0 +1,228 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 { font-family: 'Raleway', sans-serif; }
+  body, p, a, li, span { font-family: 'Noto Sans', sans-serif; }
+
+  /* Automatic text color adjustments for the very light theme sections */
+  .block-gradient {
+      background: radial-gradient(circle at center, #ffffff 0%, #f0f9ff 45%, #e0f2fe 100%);
+  }
+  .bg-primary-light .text-white,
+  .bg-primary-light.text-white,
+  .block-gradient .text-white,
+  .block-gradient.text-white {
+      color: #081a3a !important;
+  }
+  /* Protect dark buttons and premium hover buttons from any global light-theme overrides */
+  .bg-primary .text-white,
+  .bg-primary.text-white,
+  .bg-primary-light .hover\:text-white:hover,
+  .block-gradient .hover\:text-white:hover,
+  .hover\:text-white:hover {
+      color: #ffffff !important;
+  }
+  .bg-primary-light .text-slate-300,
+  .bg-primary-light .text-slate-200,
+  .block-gradient .text-slate-300,
+  .block-gradient .text-slate-200 {
+      color: #334155 !important;
+  }
+  .bg-primary-light .border-white,
+  .block-gradient .border-white {
+      border-color: #081a3a !important;
+  }
+}
+
+@layer components {
+  /* Global Base Hover Line Animation */
+  .nav-link {
+      position: relative;
+      text-decoration: none;
+      transition: color 120ms ease-in-out;
+  }
+  .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: #1789c1;
+      transition: width 120ms ease-in-out;
+  }
+  .nav-link:hover {
+      color: #1789c1 !important;
+  }
+  .nav-link:hover::after {
+      width: 100%;
+  }
+  .dark .nav-link:hover {
+      color: #1789c1 !important;
+  }
+
+  /* Active Link Permanent Animation State */
+  .nav-link.active-nav-link {
+      color: #1789c1 !important;
+  }
+  .nav-link.active-nav-link::after {
+      width: 100% !important;
+  }
+  .dark .nav-link.active-nav-link {
+      color: #1789c1 !important;
+  }
+
+  .btn-primary {
+      background-color: #081a3a;
+      color: white;
+      transition: background-color 120ms ease-in-out, transform 120ms ease-in-out;
+  }
+  .btn-primary:hover {
+      background-color: #051024;
+      transform: translateY(-1px);
+  }
+  .btn-secondary {
+      background-color: transparent;
+      border: 1px solid #081a3a;
+      color: #081a3a;
+      transition: background-color 120ms ease-in-out, color 120ms ease-in-out;
+  }
+  .btn-secondary:hover {
+      background-color: #081a3a;
+      color: white;
+  }
+  .btn-secondary-hero {
+      background-color: transparent;
+      border: 1px solid white;
+      color: white;
+      transition: background-color 120ms ease-in-out, color 120ms ease-in-out;
+  }
+  .btn-secondary-hero:hover {
+      background-color: white;
+      color: #081a3a;
+  }
+  .card-hover {
+      border: 1px solid #E6E8EB;
+      transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card-hover:hover {
+      border-color: #1789c1;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+  }
+  .dark .card-hover {
+      border-color: rgba(255,255,255,0.1);
+  }
+  .dark .card-hover:hover {
+      border-color: #1789c1;
+  }
+  .icon-hover {
+      transition: opacity 120ms ease-in-out, color 120ms ease-in-out;
+  }
+  .icon-hover:hover {
+      opacity: 0.8;
+  }
+}
+
+@layer utilities {
+  .pause-hover:hover {
+      animation-play-state: paused;
+  }
+  .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+  }
+  .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+  }
+  @keyframes subtle-zoom {
+      0% { transform: scale(1.0); }
+      100% { transform: scale(1.15); }
+  }
+  .hero-zoom {
+      animation: subtle-zoom 25s infinite alternate ease-in-out;
+  }
+
+  /* Premium CTA Button - Explicit overrides to fix hover text visibility */
+  .premium-cta-button {
+      background-color: #ffffff !important;
+      color: #0d1930 !important;
+      border: 1px solid #e5e7eb !important;
+      transition: all 0.3s ease-in-out !important;
+  }
+
+  .premium-cta-button:hover {
+      background-color: #0d1930 !important;
+      color: #ffffff !important;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+      transform: translateY(-1px) !important;
+  }
+}
+
+/* Workflow Lifecycle Animation */
+.workflow-line-fill {
+    width: 0%;
+    transition: width 2.5s ease-in-out !important;
+    transition-delay: 0.2s !important;
+}
+.reveal.active .workflow-line-fill {
+    width: 100%;
+}
+
+.workflow-container .workflow-node {
+    opacity: 0 !important;
+    transform: translateY(20px) scale(0.8) !important;
+    transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+.workflow-container.active .workflow-node:nth-child(1) { transition-delay: 0.1s !important; opacity: 1 !important; transform: translateY(0) scale(1) !important; }
+.workflow-container.active .workflow-node:nth-child(2) { transition-delay: 0.1s !important; opacity: 1 !important; transform: translateY(0) scale(1) !important; }
+.workflow-container.active .workflow-node:nth-child(3) { transition-delay: 0.1s !important; opacity: 1 !important; transform: translateY(0) scale(1) !important; }
+.workflow-container.active .workflow-node:nth-child(4) { transition-delay: 0.1s !important; opacity: 1 !important; transform: translateY(0) scale(1) !important; }
+.workflow-container.active .workflow-node:nth-child(5) { transition-delay: 0.1s !important; opacity: 1 !important; transform: translateY(0) scale(1) !important; }
+
+@keyframes workflow-process {
+    0% { box-shadow: 0 0 0 0 rgba(23, 137, 193, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(23, 137, 193, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(23, 137, 193, 0); }
+}
+
+.workflow-container.active .workflow-node:nth-child(1) .rounded-full { animation: workflow-process 2s infinite 0.1s; background-color: #1789c1; color: white; border-color: #1789c1; }
+.workflow-container.active .workflow-node:nth-child(2) .rounded-full { animation: workflow-process 2s infinite 0.1s; background-color: #1789c1; color: white; border-color: #1789c1; }
+.workflow-container.active .workflow-node:nth-child(3) .rounded-full { animation: workflow-process 2s infinite 0.1s; background-color: #1789c1; color: white; border-color: #1789c1; }
+.workflow-container.active .workflow-node:nth-child(4) .rounded-full { animation: workflow-process 2s infinite 0.1s; background-color: #1789c1; color: white; border-color: #1789c1; }
+.workflow-container.active .workflow-node:nth-child(5) .rounded-full { animation: workflow-process 2s infinite 0.1s; background-color: #1789c1; color: white; border-color: #1789c1; }
+
+/* Amoeba morphing blob shapes — roam entire hero block */
+@keyframes blob1 {
+    0%   { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; transform: translate(-30vw, -10vh) rotate(0deg); }
+    15%  { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; transform: translate(10vw,  -15vh) rotate(30deg); }
+    30%  { border-radius: 70% 30% 50% 50% / 30% 70% 40% 60%; transform: translate(30vw,   5vh) rotate(-15deg); }
+    50%  { border-radius: 40% 60% 20% 80% / 70% 40% 60% 30%; transform: translate(15vw,  18vh) rotate(50deg); }
+    65%  { border-radius: 50% 50% 60% 40% / 40% 50% 60% 50%; transform: translate(-20vw, 20vh) rotate(20deg); }
+    80%  { border-radius: 30% 70% 40% 60% / 60% 30% 50% 70%; transform: translate(-35vw,  5vh) rotate(-30deg); }
+    100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; transform: translate(-30vw, -10vh) rotate(0deg); }
+}
+@keyframes blob2 {
+    0%   { border-radius: 40% 60% 60% 40% / 40% 40% 60% 60%; transform: translate(25vw,  12vh) rotate(0deg); }
+    20%  { border-radius: 70% 30% 40% 60% / 60% 70% 30% 40%; transform: translate(-10vw,  18vh) rotate(-40deg); }
+    40%  { border-radius: 30% 70% 70% 30% / 70% 30% 60% 50%; transform: translate(-30vw, -5vh) rotate(60deg); }
+    60%  { border-radius: 60% 40% 50% 50% / 30% 60% 40% 70%; transform: translate(5vw,  -18vh) rotate(-20deg); }
+    80%  { border-radius: 50% 50% 30% 70% / 50% 40% 70% 60%; transform: translate(30vw, -10vh) rotate(45deg); }
+    100% { border-radius: 40% 60% 60% 40% / 40% 40% 60% 60%; transform: translate(25vw,  12vh) rotate(0deg); }
+}
+@keyframes blob3 {
+    0%   { border-radius: 50% 50% 40% 60% / 60% 40% 60% 40%; transform: translate(0vw, -15vh) rotate(0deg); }
+    25%  { border-radius: 20% 80% 60% 40% / 40% 60% 30% 70%; transform: translate(28vw,  5vh) rotate(70deg); }
+    50%  { border-radius: 70% 30% 30% 70% / 70% 30% 50% 50%; transform: translate(5vw,  20vh) rotate(-50deg); }
+    75%  { border-radius: 40% 60% 70% 30% / 30% 70% 40% 60%; transform: translate(-28vw, 10vh) rotate(30deg); }
+    100% { border-radius: 50% 50% 40% 60% / 60% 40% 60% 40%; transform: translate(0vw, -15vh) rotate(0deg); }
+}
+.blob-float-1 { animation: blob1 12s ease-in-out infinite; }
+.blob-float-2 { animation: blob2 16s ease-in-out infinite; }
+.blob-float-3 { animation: blob3 20s ease-in-out infinite; }
+

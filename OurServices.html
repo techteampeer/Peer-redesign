@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Services - Peer Consulting Resources</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#081a3a",
+                        "primary-light": "#1e3a66",
+                        "primary-dark": "#051126",
+                        "accent": "#1789c1",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111721",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1a2433",
+                        "border-light": "#e2e8f0",
+                        "border-dark": "#2d3748",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    boxShadow: {
+                        'subtle': '0 4px 12px rgba(0, 0, 0, 0.08)',
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <style>
+        .workflow-line-fill {
+            width: 0%;
+            transition: width 2.5s ease-in-out;
+            transition-delay: 0.4s;
+        }
+        .reveal.active .workflow-line-fill {
+            width: 100%;
+        }
+        .workflow-node {
+            opacity: 0;
+            transform: translateY(20px) scale(0.9);
+            transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .reveal.active .workflow-node {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        .reveal.active .workflow-node:nth-child(1) { transition-delay: 0.4s; }
+        .reveal.active .workflow-node:nth-child(2) { transition-delay: 0.9s; }
+        .reveal.active .workflow-node:nth-child(3) { transition-delay: 1.4s; }
+        .reveal.active .workflow-node:nth-child(4) { transition-delay: 1.9s; }
+        .reveal.active .workflow-node:nth-child(5) { transition-delay: 2.4s; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-700 dark:text-slate-300 antialiased selection:bg-accent selection:text-white">
+<header class="bg-white dark:bg-background-dark border-b border-border-light dark:border-white/10 sticky top-0 z-50 shadow-sm">
+<div class="container mx-auto px-6 lg:px-12 h-20 flex justify-between items-center">
+<a class="flex items-center gap-2 group icon-hover" href="Home.html">
+<div class="w-10 h-10 bg-primary rounded flex items-center justify-center text-white font-bold text-xl group-hover:opacity-90 transition-opacity">P</div>
+<div class="flex flex-col">
+<span class="text-primary dark:text-white font-display font-bold text-xl leading-none tracking-tight">PEER</span>
+<span class="text-slate-500 text-xs font-body tracking-wider uppercase">Consulting Resources</span>
+</div>
+</a>
+<nav class="hidden md:flex space-x-8 h-full items-center">
+<a class="nav-link h-full flex items-center font-medium px-1" href="Home.html">Home</a>
+<a class="nav-link h-full flex items-center font-medium px-1" href="AboutUs.html">About</a>
+<a class="nav-link h-full flex items-center font-medium px-1" href="OurServices.html">Services</a>
+<a class="nav-link h-full flex items-center font-medium px-1" href="Blogs.html">Blogs</a>
+<a class="nav-link h-full flex items-center font-medium px-1" href="Careers.html">Career</a>
+</nav>
+<button aria-label="menu" class="md:hidden text-primary dark:text-white p-2" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+<span class="material-icons">menu</span>
+</button>
+</div>
+<div class="hidden md:hidden bg-white dark:bg-background-dark border-t border-border-light dark:border-white/10 px-6 py-4 flex flex-col" id="mobile-menu">
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="Home.html">Home</a>
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="AboutUs.html">About</a>
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="OurServices.html">Services</a>
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="Blogs.html">Blogs</a>
+<a class="nav-link font-medium text-primary dark:text-white py-2 border-b border-border-light dark:border-white/10" href="Careers.html">Career</a>
+</div>
+</header>
+<section class="bg-primary text-white py-20 lg:py-28 relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight">Our Services</h1>
+<p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            Expert IT solutions tailored for your enterprise. We bridge the gap between complex technology and tangible business results.
+        </p>
+</div>
+</section>
+<section class="py-16 bg-surface-light dark:bg-surface-dark border-b border-border-light dark:border-border-dark">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<span class="inline-block px-3 py-1 bg-accent/10 text-accent rounded-full text-sm font-semibold mb-4 tracking-wide uppercase">Why Choose Us</span>
+<h2 class="text-3xl font-semibold text-primary dark:text-white mb-6">Built on Expertise</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
+            We are <strong class="text-primary dark:text-white font-bold">60+ professionals</strong> — software engineers, program and project managers, business analysts, designers, and quality analysts with more than <strong class="text-primary dark:text-white font-bold">15 years of experience</strong> in delivering superior services and products. We align strategy to implementation and apply the right mix of technology to add value to our clients. We provide the required visibility, planning, and agility for accelerating transformation.
+        </p>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-background-dark">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold text-primary dark:text-white">Core Capabilities</h2>
+<div class="w-20 h-1 bg-accent mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+<!-- Software Application Services -->
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg border border-border-light dark:border-border-dark hover:border-accent hover:shadow-subtle hover:-translate-y-0.5 transition-all duration-300 flex flex-col h-full">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-white transition-colors text-accent">
+<span class="material-icons-outlined text-3xl">code</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white mb-4">Software Application Services</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow leading-relaxed">
+                    We develop custom applications that fulfill your business requirements using existing and emerging technologies.
+                </p>
+<ul class="space-y-2 border-t border-border-light dark:border-border-dark pt-6">
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Custom Application Development
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Emerging Technology Integration
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Scalable Enterprise Solutions
+                    </li>
+</ul>
+</div>
+
+<!-- Business Consulting / Advisory -->
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg border border-border-light dark:border-border-dark hover:border-accent hover:shadow-subtle hover:-translate-y-0.5 transition-all duration-300 flex flex-col h-full">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-white transition-colors text-accent">
+<span class="material-icons-outlined text-3xl">business_center</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white mb-4">Business Consulting / Advisory</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow leading-relaxed">
+                    Peer Consulting practices radical transparency. We actively infuse greater information disclosure, clarity, and accuracy into our communications and intentionally engage our employees in all discussions and decision-making processes.
+                </p>
+<ul class="space-y-2 border-t border-border-light dark:border-border-dark pt-6">
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Radical Transparency &amp; Clarity
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Strategic Decision-Making
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Change Management
+                    </li>
+</ul>
+</div>
+
+<!-- Digital Transformation -->
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg border border-border-light dark:border-border-dark hover:border-accent hover:shadow-subtle hover:-translate-y-0.5 transition-all duration-300 flex flex-col h-full">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-white transition-colors text-accent">
+<span class="material-icons-outlined text-3xl">transform</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white mb-4">Digital Transformation</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow leading-relaxed">
+                    We help drive your transformation and innovation agenda by building programs that help you operate stronger today and prepare for tomorrow.
+                </p>
+<ul class="space-y-2 border-t border-border-light dark:border-border-dark pt-6">
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Innovation Agenda &amp; Roadmapping
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Process Modernization
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Future-Ready Program Design
+                    </li>
+</ul>
+</div>
+
+<!-- Systems Integration -->
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg border border-border-light dark:border-border-dark hover:border-accent hover:shadow-subtle hover:-translate-y-0.5 transition-all duration-300 flex flex-col h-full">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-white transition-colors text-accent">
+<span class="material-icons-outlined text-3xl">device_hub</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white mb-4">Systems Integration</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow leading-relaxed">
+                    We help you manage and deliver your critical IT programs and projects. We provide analysis, technical and governance expertise throughout the engagement.
+                </p>
+<ul class="space-y-2 border-t border-border-light dark:border-border-dark pt-6">
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Critical IT Program Delivery
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Technical &amp; Governance Expertise
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Systems Analysis &amp; Architecture
+                    </li>
+</ul>
+</div>
+
+<!-- Quality Assurance -->
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg border border-border-light dark:border-border-dark hover:border-accent hover:shadow-subtle hover:-translate-y-0.5 transition-all duration-300 flex flex-col h-full">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-white transition-colors text-accent">
+<span class="material-icons-outlined text-3xl">verified_user</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white mb-4">Quality Assurance</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow leading-relaxed">
+                    We provide the assurance that your organization deserves through engineering-led QA, solutions assessment, and validation.
+                </p>
+<ul class="space-y-2 border-t border-border-light dark:border-border-dark pt-6">
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Engineering-Led QA
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Solutions Assessment &amp; Validation
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Performance &amp; Compliance Testing
+                    </li>
+</ul>
+</div>
+
+<!-- Staffing -->
+<div class="group bg-surface-light dark:bg-surface-dark p-8 rounded-lg border border-border-light dark:border-border-dark hover:border-accent hover:shadow-subtle hover:-translate-y-0.5 transition-all duration-300 flex flex-col h-full">
+<div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent group-hover:text-white transition-colors text-accent">
+<span class="material-icons-outlined text-3xl">people</span>
+</div>
+<h3 class="text-xl font-bold text-primary dark:text-white mb-4">Staffing</h3>
+<p class="text-slate-600 dark:text-slate-400 mb-6 flex-grow leading-relaxed">
+                    We help you hire exceptional talent — individuals or teams — when you need it. We assume end-to-end ownership and accountability throughout the hiring process.
+                </p>
+<ul class="space-y-2 border-t border-border-light dark:border-border-dark pt-6">
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        Individual &amp; Team Placement
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        End-to-End Talent Ownership
+                    </li>
+<li class="flex items-start text-sm text-slate-600 dark:text-slate-400">
+<span class="material-icons-outlined text-accent text-sm mr-2 mt-0.5">check_circle</span>
+                        On-Demand Resource Scaling
+                    </li>
+</ul>
+</div>
+
+</div>
+</div>
+</section>
+<section class="py-20 bg-surface-light dark:bg-surface-dark border-y border-border-light dark:border-border-dark">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-bold text-primary dark:text-white">Our Project Lifecycle</h2>
+<p class="mt-4 text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+                We follow a structured, proven methodology to ensure transparency and success at every stage of engagement.
+            </p>
+</div>
+<div class="relative reveal workflow-container">
+<div class="hidden md:block absolute top-[2rem] left-0 w-full h-1 bg-border-light dark:bg-border-dark -translate-y-1/2 rounded-full z-0 overflow-hidden">
+    <div class="h-full bg-accent workflow-line-fill rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative z-10">
+<div class="flex flex-col items-center text-center group cursor-default workflow-node">
+<div class="w-16 h-16 rounded-full bg-white dark:bg-surface-dark border-2 border-accent text-accent flex items-center justify-center shadow-md mb-6 relative group-hover:bg-accent group-hover:text-white transition-colors duration-300">
+<span class="material-icons-outlined text-2xl">lightbulb</span>
+<div class="md:hidden absolute -bottom-8 h-8 w-1 bg-accent"></div>
+</div>
+<h4 class="text-lg font-bold text-primary dark:text-white mb-2 group-hover:text-accent transition-colors duration-300">Strategy</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">Requirements gathering and roadmap planning.</p>
+</div>
+<div class="flex flex-col items-center text-center group cursor-default workflow-node">
+<div class="w-16 h-16 rounded-full bg-white dark:bg-surface-dark border-2 border-accent text-accent flex items-center justify-center shadow-md mb-6 relative group-hover:bg-accent group-hover:text-white transition-colors duration-300">
+<span class="material-icons-outlined text-2xl">architecture</span>
+<div class="md:hidden absolute -bottom-8 h-8 w-1 bg-accent"></div>
+</div>
+<h4 class="text-lg font-bold text-primary dark:text-white mb-2 group-hover:text-accent transition-colors duration-300">Architecture</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">System design and technology selection.</p>
+</div>
+<div class="flex flex-col items-center text-center group cursor-default workflow-node">
+<div class="w-16 h-16 rounded-full bg-white dark:bg-surface-dark border-2 border-accent text-accent flex items-center justify-center shadow-md mb-6 relative group-hover:bg-accent group-hover:text-white transition-colors duration-300">
+<span class="material-icons-outlined text-2xl">code_off</span>
+<div class="md:hidden absolute -bottom-8 h-8 w-1 bg-accent"></div>
+</div>
+<h4 class="text-lg font-bold text-primary dark:text-white mb-2 group-hover:text-accent transition-colors duration-300">Development</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">Iterative coding and feature implementation.</p>
+</div>
+<div class="flex flex-col items-center text-center group cursor-default workflow-node">
+<div class="w-16 h-16 rounded-full bg-white dark:bg-surface-dark border-2 border-accent text-accent flex items-center justify-center shadow-md mb-6 relative group-hover:bg-accent group-hover:text-white transition-colors duration-300">
+<span class="material-icons-outlined text-2xl">bug_report</span>
+<div class="md:hidden absolute -bottom-8 h-8 w-1 bg-accent"></div>
+</div>
+<h4 class="text-lg font-bold text-primary dark:text-white mb-2 group-hover:text-accent transition-colors duration-300">QA</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">Rigorous testing and bug resolution.</p>
+</div>
+<div class="flex flex-col items-center text-center group cursor-default workflow-node">
+<div class="w-16 h-16 rounded-full bg-white dark:bg-surface-dark border-2 border-accent text-accent flex items-center justify-center shadow-md mb-6 relative group-hover:bg-accent group-hover:text-white transition-colors duration-300">
+<span class="material-icons-outlined text-2xl">rocket_launch</span>
+</div>
+<h4 class="text-lg font-bold text-primary dark:text-white mb-2 group-hover:text-accent transition-colors duration-300">Deployment</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400">Go-live support and maintenance.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-primary text-white py-16">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<h2 class="text-3xl font-bold mb-6">Ready to elevate your IT strategy?</h2>
+<p class="text-lg text-slate-300 mb-8 max-w-2xl mx-auto">
+            Connect with our team to discuss your project needs and discover how Peer Consulting Resources can drive your business forward.
+        </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-accent text-white hover:bg-primary-dark font-semibold py-3 px-8 rounded-lg transition-colors duration-300 border border-transparent" onclick="window.location.href='#contact'">
+                Start a Conversation
+            </button>
+<button class="bg-transparent border border-white/30 hover:border-white hover:bg-white text-white hover:text-primary font-semibold py-3 px-8 rounded-lg transition-colors duration-300" onclick="window.location.href='Blogs.html'">
+                View Case Studies
+            </button>
+</div>
+</div>
+</section>
+<footer class="bg-[#1e1936] text-white mt-auto pt-20 pb-10 relative border-t-8 border-[#3b345c]">
+<div class="container mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="flex flex-col items-center md:items-start text-center md:text-left">
+<a href="Home.html" class="flex flex-col items-center md:items-start justify-center cursor-pointer group mb-6">
+  <svg viewBox="0 0 100 100" class="w-20 h-20 flex-shrink-0 transition-transform group-hover:scale-105 mb-3 mx-auto md:mx-0">
+    <defs>
+      <g id="hs-white">
+        <circle cx="0" cy="-36" r="10"/>
+        <path d="M -26,-20 C -12,-10 -2,6 0,20 C 2,6 12,-10 26,-20 C 14,-14 4,-6 0,-9 C -4,-6 -14,-14 -26,-20 Z"/>
+      </g>
+    </defs>
+    <g transform="translate(50, 50)">
+      <use href="#hs-white" fill="#ffffff" transform="rotate(-54)" />
+      <use href="#hs-white" fill="#ffffff" transform="rotate(18)" />
+      <use href="#hs-white" fill="#ffffff" transform="rotate(90)" />
+      <use href="#hs-white" fill="#ffffff" transform="rotate(162)" />
+      <use href="#hs-white" fill="#ffffff" transform="rotate(234)" />
+    </g>
+  </svg>
+  <div class="flex flex-col justify-center text-center md:text-left w-full gap-0.5">
+    <div class="flex flex-wrap items-center justify-center md:justify-start gap-1">
+      <span class="text-white font-black font-display text-xl leading-none tracking-tight">PEER</span>
+      <span class="text-white font-black font-display text-xl leading-none tracking-tight">CONSULTING</span>
+    </div>
+    <span class="text-white/80 font-body text-[10px] font-bold tracking-[0.3em] uppercase leading-none mt-1 mx-auto md:mx-0">RESOURCES</span>
+  </div>
+</a>
+</div>
+<div class="text-center md:text-left">
+<h4 class="font-bold text-[15px] mb-4 text-white tracking-wide">Peer Consulting Resources, Inc</h4>
+<ul class="space-y-3 inline-block md:block font-body">
+<li class="flex items-center gap-3 text-left">
+<span class="material-icons text-white/50 text-[18px]">location_on</span>
+<span class="text-white/70 text-sm">20 Jefferson Plaza, Princeton, NJ 08540</span>
+</li>
+<li class="flex items-center gap-3 text-left">
+<span class="material-icons text-white/50 text-[18px]">schedule</span>
+<span class="text-white/70 text-sm">Monday-Friday 9:00 AM - 5:30 PM</span>
+</li>
+<li class="flex items-center gap-3 text-left">
+<span class="material-icons text-white/50 text-[18px]">phone</span>
+<span class="text-white/70 text-sm">+1 732 444 4645</span>
+</li>
+<li class="flex items-center gap-3 text-left">
+<span class="material-icons text-white/50 text-[18px]">mail</span>
+<span class="text-white/70 text-sm hover:text-white transition-colors cursor-pointer">contact@peer-consulting.com</span>
+</li>
+</ul>
+<div class="flex justify-center md:justify-start gap-4 mt-6">
+<a class="text-white/50 hover:text-white transition-colors" href="#">
+<span class="sr-only">X (Twitter)</span>
+<svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+</a>
+<a class="text-white/50 hover:text-white transition-colors" href="https://www.linkedin.com/company/peer-consulting/posts/?feedView=all">
+<span class="sr-only">LinkedIn</span>
+<svg class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+</div>
+</div>
+<div class="text-center md:text-left">
+<ul class="space-y-4">
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="Home.html">Home</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="OurServices.html">Services</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Industries</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Company</a></li>
+</ul>
+</div>
+<div class="text-center md:text-left">
+<ul class="space-y-4">
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="Careers.html">Careers</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Contact</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Privacy Policy</a></li>
+<li><a class="text-white/70 hover:text-white transition-colors text-sm" href="#">Terms of Use</a></li>
+</ul>
+</div>
+</div>
+<div class="flex justify-center items-center">
+<p class="text-white/50 text-[11px] font-body tracking-wider">© 2024 Peer Consulting Resources, Inc. All Rights Reserved.</p>
+</div>
+<div class="absolute bottom-8 right-6 lg:right-12">
+<a href="#" class="w-10 h-10 bg-white rounded flex items-center justify-center group hover:bg-gray-200 transition-colors shadow-lg">
+<span class="material-icons text-black group-hover:-translate-y-1 transition-transform">expand_less</span>
+</a>
+</div>
+</div>
+</footer>
+<script src="nav.js"></script>
+</body></html>
